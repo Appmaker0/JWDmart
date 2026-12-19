@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your Shop – Everyday finds you’ll love</title>
+<meta name="claude:search" content="Landing page for a small online shop. Visitors see a hero banner, product categories, reasons to shop, and a newsletter signup form. Clean, warm look with light and dark modes. Similar to a boutique store or e-commerce storefront home page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#faf7f2;--fg:#1f1b16;--muted:#6b645a;--card:#fff;--line:#e6dfd3;--accent:#d9573b;--accent-fg:#fff;--c1:#f3c9b8;--c2:#cfe0c8;--c3:#c9d6ee;--c4:#f1e0a6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16130f;--fg:#f5efe6;--muted:#a79f92;--card:#211d18;--line:#352f27;--accent:#ee7a5f;--accent-fg:#16130f;--c1:#6b3f30;--c2:#3b5136;--c3:#35456b;--c4:#6b5c2a}}
+:root[data-theme="dark"]{--bg:#16130f;--fg:#f5efe6;--muted:#a79f92;--card:#211d18;--line:#352f27;--accent:#ee7a5f;--accent-fg:#16130f;--c1:#6b3f30;--c2:#3b5136;--c3:#35456b;--c4:#6b5c2a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:.95rem}
+.hero{padding:48px 0 40px}
+.hero h1{font-size:clamp(2rem,8vw,3.5rem);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:34em;margin:0 0 24px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:0;font-size:1rem;cursor:pointer}
+h2{font-size:1.5rem;letter-spacing:-.02em;margin:48px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.cat{border-radius:18px;padding:18px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;font-weight:700}
+.cat i{display:block;width:44px;height:44px;border-radius:50%;background:var(--fg);opacity:.15}
+.cat small{font-weight:500;color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.why div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.why b{display:block;margin-bottom:4px}
+.why span{color:var(--muted);font-size:.95rem}
+.news{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;margin:48px 0}
+.news h2{margin-top:0}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+input{flex:1;min-width:180px;padding:14px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:1rem}
+#msg{margin:12px 0 0;color:var(--accent);font-weight:600}
+.pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.pay div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center;font-weight:700}.pay small{display:block;font-weight:500;color:var(--muted);margin-top:4px}
+footer{color:var(--muted);font-size:.9rem;padding:8px 0 32px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">Your<span>Shop</span></div><nav><a href="#shop">Shop</a><a href="#why">Why us</a><a href="#pay">Payment</a><a href="#join">Join</a></nav></header>
+<section class="hero">
+<h1>Everyday finds you’ll actually love.</h1>
+<p>Carefully picked products for home, style and gifting, delivered to your door.</p>
+<a class="btn" href="#shop">Start shopping</a>
+</section>
+<h2 id="shop">Shop by category</h2>
+<div class="grid">
+<div class="cat" style="background:var(--c1)"><i></i><div>Home<br><small>Cozy &amp; useful</small></div></div>
+<div class="cat" style="background:var(--c2)"><i></i><div>Style<br><small>New arrivals</small></div></div>
+<div class="cat" style="background:var(--c3)"><i></i><div>Gifts<br><small>For everyone</small></div></div>
+<div class="cat" style="background:var(--c4)"><i></i><div>Sale<br><small>Limited time</small></div></div>
+</div>
+<h2 id="why">Why shop with us</h2>
+<div class="why">
+<div><b>Free shipping</b><span>On every order over ₹1000.</span></div>
+<div><b>Easy returns</b><span>30 days, no questions asked.</span></div>
+<div><b>Secure checkout</b><span>Your payment details stay safe.</span></div>
+</div>
+<h2 id="pay">Pay your way</h2>
+<div class="pay">
+<div>Cash on Delivery<small>Pay when it arrives</small></div>
+<div>UPI<small>GPay, PhonePe, Paytm &amp; more</small></div>
+<div>Debit &amp; Credit Cards<small>Visa, Mastercard, RuPay</small></div>
+</div>
+<section class="news" id="join">
+<h2>Get 10% off your first order</h2>
+<div class="row"><input id="email" type="email" placeholder="Your email" aria-label="Email"><button class="btn" id="go">Sign me up</button></div>
+<p id="msg"></p>
+</section>
+<footer>© 2026 Your Shop · Contact: hello@yourshop.com</footer>
+</div>
+<script>
+document.getElementById('go').addEventListener('click',function(){
+var v=document.getElementById('email').value.trim(),m=document.getElementById('msg');
+m.textContent=/^\S+@\S+\.\S+$/.test(v)?'Thanks! Check your inbox for your code.':'Please enter a valid email.';
+});
+</script>
+</body>
+</html>
